@@ -51,9 +51,9 @@ Example: python main.py sample_pid.jpeg
 
 3. ANALYZER.PY
 --------------
-Purpose: Core AI analysis engine using Google Vertex AI (Gemini 2.5 Pro)
+Purpose: Core AI analysis engine using the Gemini Developer API (Gemini 2.5 Pro)
 Functionality:
-- Initializes Google Cloud Vertex AI with project configuration
+- Initializes the Gemini API client with API key configuration
 - Preprocesses images before AI analysis
 - Uses sophisticated prompts for P&ID component detection
 - Extracts structured data including:
@@ -290,7 +290,7 @@ Contents:
 Purpose: Python package dependencies
 Contents:
 - Streamlit: Web application framework
-- Google Cloud AI Platform: Vertex AI integration
+- Google Gemini Developer API: Gemini model integration
 - OpenCV: Image processing
 - NetworkX: Graph operations
 - Pyvis: Interactive network visualization
@@ -311,7 +311,7 @@ Contents:
 Purpose: Deployment instructions and configuration
 Contents:
 - Streamlit Cloud deployment guide
-- Google Cloud setup instructions
+- Gemini API key setup instructions
 - Environment variable configuration
 - Secrets management
 - Production deployment steps
@@ -355,7 +355,7 @@ The files work together in the following workflow:
    - Preparation for AI analysis
 
 3. AI ANALYSIS (analyzer.py)
-   - Google Vertex AI (Gemini 2.5 Pro) processes the image
+   - Google Gemini Developer API (Gemini 2.5 Pro) processes the image
    - Extracts structured data with bounding boxes
    - Returns comprehensive component information
 
@@ -397,7 +397,7 @@ The files work together in the following workflow:
 ================================================================================
 
 - Streamlit: Web application framework
-- Google Vertex AI (Gemini 2.5 Pro): AI analysis engine
+- Google Gemini Developer API (Gemini 2.5 Pro): AI analysis engine
 - Fabric.js: Interactive canvas graphics
 - Pyvis: Interactive network visualization
 - NetworkX: Graph operations and algorithms

@@ -10,7 +10,7 @@ opencv-python>=4.10.0
 Pillow>=10.4.0
 
 # AI/ML Libraries
-google-cloud-aiplatform>=1.45.0
+google-genai
 
 # Graph Visualization
 pyvis>=0.3.2

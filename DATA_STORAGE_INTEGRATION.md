@@ -55,7 +55,7 @@ temp_uploads/            # Temporary upload files
 - Integration with both AI-detected and user-added components
 
 ### ✅ AI Analysis
-- Google Vertex AI (Gemini 2.5 Pro) integration
+- Google Gemini Developer API (Gemini 2.5 Pro) integration
 - Comprehensive component detection
 - Schema validation and post-processing
 

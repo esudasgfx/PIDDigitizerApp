@@ -43,7 +43,7 @@ temp_uploads/
 temp_outputs/
 *.tmp
 
-# Google Cloud credentials
+# API credentials
 *.json
 !requirements.txt
 
