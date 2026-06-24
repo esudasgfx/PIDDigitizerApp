@@ -1,6 +1,6 @@
 # P&ID Digitizer 4.0 - Advanced AI-Powered Process Diagram Analysis
 
-An intelligent web application that uses Google's Vertex AI (Gemini) to analyze P&ID (Piping and Instrumentation Diagram) images and extract structured data. Now featuring an **Interactive Canvas** for complete P&ID design capabilities!
+An intelligent web application that uses Google's Gemini Developer API to analyze P&ID (Piping and Instrumentation Diagram) images and extract structured data. Now featuring an **Interactive Canvas** for complete P&ID design capabilities!
 
 ## 🚀 Live Demo
 
@@ -43,7 +43,7 @@ An intelligent web application that uses Google's Vertex AI (Gemini) to analyze 
 ## 🛠️ Technology Stack
 
 - **Frontend**: Streamlit with custom HTML5 Canvas
-- **AI/ML**: Google Vertex AI (Gemini 2.5 Pro)
+- **AI/ML**: Google Gemini Developer API (Gemini 2.5 Pro)
 - **Graphics**: Fabric.js for interactive canvas, Pyvis for network visualization
 - **Image Processing**: OpenCV, PIL
 - **Data Visualization**: NetworkX, Matplotlib
@@ -83,15 +83,12 @@ An intelligent web application that uses Google's Vertex AI (Gemini) to analyze 
    pip install -r requirements.txt
    ```
 
-3. **Set up Google Cloud credentials**:
-   - Create a Google Cloud project
-   - Enable Vertex AI API
-   - Create a service account with Vertex AI permissions
+3. **Set up Gemini API credentials**:
+   - Create a Gemini API key in [Google AI Studio](https://aistudio.google.com/app/apikey)
    - Set environment variables:
      ```bash
-     export GOOGLE_CLOUD_PROJECT_ID="your-project-id"
-     export GOOGLE_CLOUD_LOCATION="us-central1"
-     export GOOGLE_CLOUD_MODEL_ID="gemini-2.5-pro"
+     export GEMINI_API_KEY="your-api-key"
+     export GEMINI_MODEL_ID="gemini-2.5-pro"
      ```
 
 4. **Run the application**:
@@ -102,11 +99,11 @@ An intelligent web application that uses Google's Vertex AI (Gemini) to analyze 
 ### Streamlit Cloud Deployment
 
 1. **Fork this repository**
-2. **Set up Google Cloud project** (see detailed instructions in DEPLOYMENT.md)
+2. **Create a Gemini API key** (see detailed instructions in DEPLOYMENT.md)
 3. **Deploy to Streamlit Cloud**:
    - Go to [share.streamlit.io](https://share.streamlit.io)
    - Connect your GitHub repository
-   - Configure secrets with your Google Cloud project details
+   - Configure secrets with your Gemini API key
    - Deploy!
 
 ## 📊 Data Structure
@@ -170,26 +167,24 @@ The application extracts and manages the following data categories:
 
 ### Environment Variables
 
-- `GOOGLE_CLOUD_PROJECT_ID`: Your Google Cloud project ID
-- `GOOGLE_CLOUD_LOCATION`: GCP region (default: us-central1)
-- `GOOGLE_CLOUD_MODEL_ID`: AI model (default: gemini-2.5-pro)
+- `GEMINI_API_KEY`: Your Google AI Studio Gemini API key
+- `GEMINI_MODEL_ID`: AI model (default: gemini-2.5-pro)
 
 ### Streamlit Secrets
 
 Configure in Streamlit Cloud dashboard:
 
 ```toml
-[gcp]
-project_id = "your-project-id"
-location = "us-central1"
+[gemini]
+api_key = "your-api-key"
 model_id = "gemini-2.5-pro"
 ```
 
 ## 🛡️ Security & Privacy
 
 - **No Data Storage**: Images are processed in memory and not stored permanently
-- **Secure Processing**: All AI processing happens through Google Cloud Vertex AI
-- **Credential Management**: Google Cloud credentials are securely managed
+- **Secure Processing**: AI processing happens through Google's Gemini Developer API
+- **Credential Management**: Gemini API credentials are securely managed
 - **Temporary Files**: All temporary files are automatically cleaned up
 - **Session Privacy**: User designs are maintained only during the session
 
@@ -251,7 +246,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🙏 Acknowledgments
 
-- **Google Cloud Vertex AI** team for the powerful Gemini model
+- **Google Gemini** team for the powerful Gemini model
 - **Streamlit** team for the excellent web framework
 - **Fabric.js** community for the interactive canvas capabilities
 - **OpenCV** community for image processing capabilities
