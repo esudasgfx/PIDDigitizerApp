@@ -1,0 +1,16 @@
+instructor[google-genai]
+google-genai
+google-generativeai
+opencv-python
+Pillow
+numpy
+plotly
+networkx
+streamlit
+python-dotenv
+scikit-image
+matplotlib
+pandas
+pydantic>=2
+kaleido
+pytest
